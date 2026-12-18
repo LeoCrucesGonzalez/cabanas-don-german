@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cabaña · Cabañas Don Germán</title>
+<meta name="description" content="Fotos, detalles y consulta de disponibilidad de la cabaña en Cabañas Don Germán, Saltos del Laja.">
+<meta name="theme-color" content="#4a2c17">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css?v=44605e3">
+</head>
+<body data-page="cabana">
+<header id="cabecera"></header>
+
+<main>
+<section class="page-head">
+  <img class="head-bg" src="img/galeria/09-jardin-piscina.jpg" alt="" aria-hidden="true">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Inicio</a> / <a href="cabanas.html">Cabañas</a> / <span id="c-crumb"></span></p>
+    <h1 id="c-name">Cabaña</h1>
+    <p id="c-sub"></p>
+  </div>
+  <div class="planks-edge"></div>
+</section>
+
+<section class="band">
+  <div class="wrap detail">
+    <div>
+      <div class="viewer framed" id="viewer"></div>
+      <p id="c-desc" style="margin-top:20px"></p>
+      <ul class="ticks" id="c-feats"></ul>
+    </div>
+    <aside class="side card">
+      <h2>Detalles</h2>
+      <dl class="spec-table" id="c-specs"></dl>
+      <div class="hours js-horarios" role="group" aria-label="Horarios"></div>
+      <form id="c-form" class="card" style="padding:16px;display:grid;gap:10px;box-shadow:none">
+        <b>Consulta precio y disponibilidad</b>
+        <div class="q2">
+          <label>Llegada<input id="c-in" type="date"></label>
+          <label>Salida<input id="c-out" type="date"></label>
+        </div>
+        <label>Personas<select id="c-ppl"></select></label>
+        <a class="btn wa full" id="c-send" data-msg="1" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="img/icons.svg#i-wa"/></svg>Consultar por WhatsApp</a>
+      </form>
+      <p class="tiny" style="margin:0">Las tinajas son un servicio aparte. Pregúntanos por su valor al consultar.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <div class="row-between head">
+      <div><p class="hand">Más opciones</p><h2>Otras cabañas</h2></div>
+      <a class="btn line" href="cabanas.html">Ver todas<svg aria-hidden="true"><use href="img/icons.svg#i-arrow"/></svg></a>
+    </div>
+    <div class="cabs swipe" id="c-others"></div>
+  </div>
+</section>
+</main>
+
+<footer id="pie"></footer>
+<script src="js/datos.js?v=44605e3"></script>
+<script src="js/sitio.js?v=44605e3"></script>
+</body>
+</html>

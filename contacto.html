@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto y precios · Cabañas Don Germán</title>
+<meta name="description" content="Consulta precios y disponibilidad de Cabañas Don Germán en Saltos del Laja por WhatsApp. Mapa, horario de recepción y preguntas frecuentes.">
+<meta name="theme-color" content="#4a2c17">
+<meta property="og:image" content="https://leocrucesgonzalez.github.io/cabanas-don-german/img/og.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css?v=44605e3">
+</head>
+<body data-page="contacto">
+<header id="cabecera"></header>
+
+<main>
+<section class="page-head">
+  <img class="head-bg" src="img/galeria/11-entrada.jpg" alt="" aria-hidden="true">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Inicio</a> / Contacto</p>
+    <p class="hand">Hablemos</p>
+    <h1>Consulta precios y disponibilidad</h1>
+    <p>Completa tus datos y te abrimos WhatsApp con el mensaje listo. Te respondemos con valores y cabañas disponibles.</p>
+  </div>
+  <div class="planks-edge"></div>
+</section>
+
+<section class="band" id="reservar">
+  <div class="wrap two contact-two" style="align-items:start">
+    <div class="rv">
+      <p class="hand">Escríbenos</p>
+      <h2>Estamos para ayudarte</h2>
+      <ul class="contact-list">
+        <li><div class="ico g"><svg aria-hidden="true"><use href="img/icons.svg#i-wa"/></svg></div><div><b>WhatsApp</b><a class="js-wa" href="#"><span class="js-tel"></span></a></div></li>
+        <li><div class="ico"><svg aria-hidden="true"><use href="img/icons.svg#i-clock"/></svg></div><div><b>Recepción</b><span id="hor"></span></div></li>
+        <li><div class="ico b"><svg aria-hidden="true"><use href="img/icons.svg#i-map"/></svg></div><div><b>Ubicación</b><span id="dir"></span></div></li>
+      </ul>
+      <div class="hours js-horarios" role="group" aria-label="Horarios"></div>
+      <p class="tiny">Si el botón no abre WhatsApp, escríbenos directamente a este número.</p>
+    </div>
+    <form id="f" class="formcard card rv" novalidate>
+      <label class="full">Nombre<input id="name" autocomplete="name" placeholder="Tu nombre"></label>
+      <label>Llegada<input id="in" type="date"></label>
+      <label>Salida<input id="out" type="date"></label>
+      <label>Personas<select id="ppl"></select></label>
+      <label>Cabaña<select id="cab"></select></label>
+      <label class="check full"><input id="tinaja" type="checkbox">Me interesa la tinaja (servicio aparte)</label>
+      <label class="full">Comentario (opcional)<textarea id="coment" placeholder="¿Algo que debamos saber?"></textarea></label>
+      <div class="full preview"><span>Así se verá tu mensaje:</span><div id="preview" aria-live="polite"></div></div>
+      <a class="btn wa full" id="send" data-msg="1" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="img/icons.svg#i-wa"/></svg>Enviar consulta por WhatsApp</a>
+    </form>
+  </div>
+</section>
+
+<section class="band alt" id="mapa">
+  <div class="wrap two" style="align-items:stretch">
+    <iframe class="map" id="map" title="Mapa de Cabañas Don Germán" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <div class="rv">
+      <p class="hand">Cómo llegar</p>
+      <h2>Junto a la Ruta 5 Sur</h2>
+      <p>Estamos en el sector Saltos del Laja, comuna de Cabrero, junto al río Laja y a pocos minutos caminando de la cascada principal.</p>
+      <div class="js-viaje"></div>
+      <a class="btn wood" id="gmaps" href="#" target="_blank" rel="noopener" style="margin-top:12px"><svg aria-hidden="true"><use href="img/icons.svg#i-map"/></svg>Abrir en Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="preguntas">
+  <div class="wrap narrow">
+    <div class="head center"><p class="hand">Dudas</p><h2>Preguntas frecuentes</h2></div>
+    <div class="faq" id="faq"></div>
+  </div>
+</section>
+</main>
+
+<footer id="pie"></footer>
+<script src="js/datos.js?v=44605e3"></script>
+<script src="js/sitio.js?v=44605e3"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "fotos": [
+    {
+      "src": "img/galeria/01-piscina.jpg",
+      "titulo": "Piscina rodeada de jardín"
+    },
+    {
+      "src": "img/galeria/02-tinaja.jpg",
+      "titulo": "Tinaja de agua caliente"
+    },
+    {
+      "src": "img/galeria/03-terraza-quincho.jpg",
+      "titulo": "Terraza techada entre árboles"
+    },
+    {
+      "src": "img/galeria/04-cabanas-arboles.jpg",
+      "titulo": "Cabañas entre árboles"
+    },
+    {
+      "src": "img/galeria/05-living-comedor.jpg",
+      "titulo": "Living comedor"
+    },
+    {
+      "src": "img/galeria/06-dormitorio-matrimonial.jpg",
+      "titulo": "Dormitorio matrimonial"
+    },
+    {
+      "src": "img/galeria/07-dormitorio-camarote.jpg",
+      "titulo": "Dormitorio con camarote"
+    },
+    {
+      "src": "img/galeria/08-cocina.jpg",
+      "titulo": "Cocina"
+    },
+    {
+      "src": "img/galeria/09-jardin-piscina.jpg",
+      "titulo": "Jardín y piscina"
+    },
+    {
+      "src": "img/galeria/10-vegetacion-rio.jpg",
+      "titulo": "Vegetación junto al río Laja"
+    },
+    {
+      "src": "img/galeria/11-entrada.jpg",
+      "titulo": "Entrada a las cabañas"
+    }
+  ]
+}

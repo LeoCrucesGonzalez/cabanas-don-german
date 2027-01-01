@@ -1,0 +1,233 @@
+{
+  "cabanas": [
+    {
+      "id": "cabana-1",
+      "nombre": "Cabaña 1",
+      "tipo": "Cabaña",
+      "capacidad": "5",
+      "dormitorios": "2",
+      "camas": "1 matrimonial, 1 de 1.5 pl, 1 camarote 1 pl.",
+      "banos": "1",
+      "tinaja": "no",
+      "descripcion": "",
+      "caracteristicas": [],
+      "fotos": [
+        "img/cabanas/cabana-1/foto-20261228-214959-5abf81.jpg"
+      ],
+      "destacado": "",
+      "atiende": [
+        "german",
+        "blanca"
+      ]
+    },
+    {
+      "id": "cabana-2",
+      "nombre": "Cabaña 2",
+      "tipo": "Cabaña",
+      "capacidad": "5",
+      "dormitorios": "2",
+      "camas": "1 matrimonial, 1 de 1.5 pl, 1 camarote",
+      "banos": "1",
+      "tinaja": "no",
+      "descripcion": "",
+      "caracteristicas": [],
+      "fotos": [],
+      "destacado": "",
+      "atiende": [
+        "german",
+        "blanca"
+      ]
+    },
+    {
+      "id": "cabana-3",
+      "nombre": "Cabaña 3",
+      "tipo": "Cabaña",
+      "capacidad": "6",
+      "dormitorios": "2",
+      "camas": "2 matrimoniales, 1 camarote de 1pl. arriba, 1.5 pl abajo.",
+      "banos": "1",
+      "tinaja": "si",
+      "descripcion": "",
+      "caracteristicas": [],
+      "fotos": [
+        "img/cabanas/cabana-3/foto-20261228-215451-245cc9.jpg"
+      ],
+      "destacado": "",
+      "atiende": [
+        "gloria"
+      ]
+    },
+    {
+      "id": "cabana-4",
+      "nombre": "Cabaña 4",
+      "tipo": "Cabaña",
+      "capacidad": "5",
+      "dormitorios": "2",
+      "camas": "1 matrimonial, 1 de 1.5 pl, 1 camarote",
+      "banos": "1",
+      "tinaja": "si",
+      "descripcion": "",
+      "caracteristicas": [],
+      "fotos": [
+        "img/cabanas/cabana-4/foto-20261228-215550-9b3d6a.jpg"
+      ],
+      "destacado": "",
+      "atiende": [
+        "gloria"
+      ]
+    },
+    {
+      "id": "cabana-5",
+      "nombre": "Cabaña 5",
+      "tipo": "Cabaña",
+      "capacidad": "5",
+      "dormitorios": "2",
+      "camas": "1 matrimonial, 1 de 1.5 pl, 1 camarote",
+      "banos": "1",
+      "tinaja": "no",
+      "descripcion": "",
+      "caracteristicas": [],
+      "fotos": [
+        "img/cabanas/cabana-5/foto-20261228-215649-dd623d.jpg"
+      ],
+      "destacado": "",
+      "atiende": [
+        "german",
+        "blanca"
+      ]
+    },
+    {
+      "id": "cabana-6",
+      "nombre": "Cabaña 6",
+      "tipo": "Cabaña",
+      "capacidad": "5",
+      "dormitorios": "2",
+      "camas": "1 matrimonial, 1 de 1.5 pl, 1 camarote",
+      "banos": "1",
+      "tinaja": "si",
+      "descripcion": "",
+      "caracteristicas": [],
+      "fotos": [
+        "img/cabanas/cabana-6/foto-20261228-215733-8b41c3.jpg",
+        "img/cabanas/cabana-6/foto-20261228-215717-82bdc8.jpg"
+      ],
+      "destacado": "",
+      "atiende": [
+        "german",
+        "blanca"
+      ]
+    },
+    {
+      "id": "cabana-7",
+      "nombre": "Cabaña 7",
+      "tipo": "Cabaña",
+      "capacidad": "5",
+      "dormitorios": "2",
+      "camas": "1 matrimonial, 1 de 1.5 pl, 1 camarote",
+      "banos": "1",
+      "tinaja": "no",
+      "descripcion": "",
+      "caracteristicas": [],
+      "fotos": [],
+      "destacado": "",
+      "atiende": [
+        "german",
+        "blanca"
+      ]
+    },
+    {
+      "id": "cabana-8",
+      "nombre": "Cabaña 8",
+      "tipo": "Cabaña",
+      "capacidad": "5",
+      "dormitorios": "2",
+      "camas": "1 matrimonial, 1 de 1.5 pl, 1 camarote",
+      "banos": "1",
+      "tinaja": "si",
+      "descripcion": "",
+      "caracteristicas": [],
+      "fotos": [],
+      "destacado": "",
+      "atiende": [
+        "german",
+        "blanca"
+      ]
+    },
+    {
+      "id": "cabana-9",
+      "nombre": "Cabaña 9",
+      "tipo": "Cabaña",
+      "capacidad": "5",
+      "dormitorios": "2",
+      "camas": "1 matrimonial, 1 de 1.5 pl, 1 camarote",
+      "banos": "1",
+      "tinaja": "si",
+      "descripcion": "",
+      "caracteristicas": [],
+      "fotos": [],
+      "destacado": "",
+      "atiende": [
+        "german",
+        "blanca"
+      ]
+    },
+    {
+      "id": "cabana-11",
+      "nombre": "Cabaña 11",
+      "tipo": "Cabaña",
+      "capacidad": "6",
+      "dormitorios": "3",
+      "camas": "2 matrimoniales, 2 de 1/2 plaza y 1 de plaza",
+      "banos": "1",
+      "tinaja": "no",
+      "descripcion": "",
+      "caracteristicas": [],
+      "fotos": [
+        "img/cabanas/cabana-11/foto-20261228-225947-52ef29.jpg"
+      ],
+      "destacado": "",
+      "atiende": [
+        "german",
+        "blanca"
+      ]
+    },
+    {
+      "id": "habitacion",
+      "nombre": "Habitación",
+      "tipo": "Habitación",
+      "capacidad": "2",
+      "dormitorios": "1",
+      "camas": "1 matrimonial",
+      "banos": "1",
+      "tinaja": "si",
+      "descripcion": "",
+      "caracteristicas": [],
+      "fotos": [
+        "img/cabanas/habitacion/foto-20261228-230004-99b250.jpg"
+      ],
+      "destacado": "",
+      "atiende": [
+        "gloria"
+      ]
+    },
+    {
+      "id": "palafito",
+      "nombre": "Habitación palafito",
+      "tipo": "Habitación",
+      "capacidad": "2",
+      "dormitorios": "1",
+      "camas": "1 matrimonial",
+      "banos": "1",
+      "tinaja": "no",
+      "descripcion": "",
+      "caracteristicas": [],
+      "fotos": [],
+      "destacado": "",
+      "atiende": [
+        "german",
+        "blanca"
+      ],
+      "slug": "habitacion-palafito"
+    }
+  ]
+}

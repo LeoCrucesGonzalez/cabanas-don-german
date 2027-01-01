@@ -1,0 +1,34 @@
+{
+  "espacios": [
+    {
+      "id": "piscina",
+      "titulo": "Piscina",
+      "texto": "Piscina rodeada de árboles y jardín, con reposeras de madera para tomar sol y descansar.",
+      "fotos": [
+        "img/espacios/piscina/foto-20261228-piscina-01.jpg",
+        "img/espacios/piscina/foto-20261228-piscina-02.jpg",
+        "img/espacios/piscina/foto-20261228-piscina-03.jpg",
+        "img/espacios/piscina/foto-20261228-piscina-04.jpg",
+        "img/espacios/piscina/foto-20261228-piscina-05.jpg"
+      ]
+    },
+    {
+      "id": "tinajas",
+      "titulo": "Tinajas frente al río",
+      "texto": "Tinajas techadas con vista al río Laja y sus caídas de agua, entre árboles y con parrilla para compartir. Servicio aparte.",
+      "preferencia": [
+        "cabana-3",
+        "cabana-4",
+        "habitacion"
+      ],
+      "fotos": [
+        "img/espacios/tinajas/foto-20261228-tinajas-03.jpg",
+        "img/espacios/tinajas/foto-20261228-tinajas-06.jpg",
+        "img/espacios/tinajas/foto-20261228-tinajas-01.jpg",
+        "img/espacios/tinajas/foto-20261228-tinajas-02.jpg",
+        "img/espacios/tinajas/foto-20261228-tinajas-04.jpg",
+        "img/espacios/tinajas/foto-20261228-tinajas-05.jpg"
+      ]
+    }
+  ]
+}

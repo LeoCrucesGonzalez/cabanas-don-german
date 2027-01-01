@@ -1,0 +1,12 @@
+Fuentes incluidas en este sitio (copias locales, subconjunto latino):
+
+- Fraunces  (c) The Fraunces Project Authors  - https://github.com/undercasetype/Fraunces
+- Nunito    (c) The Nunito Project Authors    - https://github.com/googlefonts/nunito
+- Caveat    (c) The Caveat Project Authors    - https://github.com/googlefonts/caveat
+
+Las tres se distribuyen bajo la SIL Open Font License, versión 1.1.
+Texto completo de la licencia: https://openfontlicense.org/open-font-license-official-text/
+
+Se alojan en el propio sitio (en vez de cargarlas desde Google Fonts) para que
+ninguna visita quede registrada en servidores de terceros y para que la página
+cargue más rápido.
